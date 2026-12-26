@@ -12,6 +12,7 @@
 | ID Photo Maker | `com.zizworks.photosizeeditor` | https://zig-zag-wag.github.io/PrivatePolicy/id-photo-maker/privacy.html |
 | MD Reader | `com.zizworks.mdreader` | https://zig-zag-wag.github.io/PrivatePolicy/md-reader/privacy.html |
 | Any Convert | `com.zizworks.anyconvert` | https://zig-zag-wag.github.io/PrivatePolicy/any-convert/privacy.html |
+| Cube Pie | `com.zizworks.cubepie` | https://zig-zag-wag.github.io/PrivatePolicy/cube-pie/privacy.html |
 
 首页（人看的入口）：https://zig-zag-wag.github.io/PrivatePolicy/
 
